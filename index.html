@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dika Itsyarn18 - Wikipedia bahasa Indonesia, ensiklopedia bebas</title>
+    
+    <!-- FAVICON (Logo Tab Browser) -->
+    <link rel="icon" type="image/png" href="https://vignette.wikia.nocookie.net/wutheringwaves/images/d/d7/Resonator_Chisa.png">
+
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -25,7 +29,6 @@
     </script>
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="icon" type="image/png" href="https://vignette.wikia.nocookie.net/wutheringwaves/images/d/d7/Resonator_Chisa.png">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Linux+Libertine:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
         
@@ -116,12 +119,16 @@
             </a>
         </div>
 
-        <!-- Search Bar -->
-        <div class="flex-1 max-w-xl mx-4">
+        <!-- Interactive Search Bar with Dropdown -->
+        <div class="flex-1 max-w-xl mx-4 relative">
             <div class="relative">
                 <input type="text" id="searchInput" placeholder="Cari di Wikipedia Dika Itsyarn18..." 
-                       class="w-full bg-gray-100 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-full py-1.5 pl-9 pr-4 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 dark:text-white">
+                       class="w-full bg-gray-100 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-full py-1.5 pl-9 pr-4 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 dark:text-white"
+                       autocomplete="off">
                 <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-gray-400 text-xs"></i>
+            </div>
+            <!-- Dropdown Hasil Pencarian -->
+            <div id="searchSearchResults" class="hidden absolute left-0 right-0 top-full mt-2 bg-white dark:bg-wikiDarkCard border border-gray-300 dark:border-wikiDarkBorder rounded-lg shadow-xl max-h-60 overflow-y-auto z-50 text-sm">
             </div>
         </div>
 
@@ -196,9 +203,10 @@
                             Lord Dika Al-Gachawi
                         </div>
 
-                        <!-- Infobox Avatar Image -->
+                        <!-- Infobox Avatar Image (Chisa Wuthering Waves with no-referrer) -->
                         <div class="text-center mb-4 relative group">
                             <img src="https://vignette.wikia.nocookie.net/wutheringwaves/images/d/d7/Resonator_Chisa.png" 
+                                 referrerpolicy="no-referrer"
                                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=400&q=80';"
                                  alt="Chisa Kuchiba - Waifu Lord Dika" 
                                  class="w-48 h-48 rounded-xl mx-auto border-4 border-blue-500/40 object-cover shadow-md hover:scale-105 transition-transform duration-300">
@@ -282,14 +290,14 @@
                     <!-- Section 1: Ringkasan & Profil -->
                     <section id="ringkasan">
                         <p class="mb-4">
-                            <strong>Dika Itsyarn18</strong> (sering disapa sebagai <em>Lord Dika Al-Gachawi</em>) adalah sebuah entitas legenda urban, moderator saluran (channel), dan fenomena internet lokal di komunitas Discord. Ia dikenal luas karena obsesinya yang melampaui nalar terhadap karakter dua dimensi 
+                            <strong>Dika Itsyarn18</strong> (sering disapa sebagai <em>Lord Dika Al-Gachawi</em>) adalah sebuah entitas legenda urban, moderator saluran (channel), dan fenomena internet lokal di komunitas Discord[cite: 1]. Ia dikenal luas karena obsesinya yang melampaui nalar terhadap karakter dua dimensi 
                             <span class="tooltip-container">
                                 Chisa Kuchiba
                                 <span class="tooltip-box bg-gray-900 text-white text-xs p-2.5 rounded shadow-xl font-normal">
                                     Karakter 2D dari game Wuthering Waves yang menjadi pusat kebucinan Dika.
                                 </span>
                             </span> 
-                            dari permainan video <em>Wuthering Waves</em>.
+                            dari permainan video <em>Wuthering Waves</em>[cite: 1].
                         </p>
                         <p>
                             Kiprahnya diwarnai dengan kontroversi penyangkalan diri (<em>tsundere</em>), penciptaan banyak akun samaran (<em>burner accounts</em>) untuk menutupi jejak digitalnya, skandal perselingkuhan gacha dengan karakter elemen biru, operasi propaganda berbayar via streamer, hingga pembentukan komite militer sirkel bernama 
@@ -309,10 +317,10 @@
                             1. Kontroversi "Tsundere" dan Skandal Hater Nomor 2
                         </h2>
                         <p class="mb-3">
-                            Meskipun bukti kebucinannya bertebaran, Dika memiliki ego yang sangat rapuh, terutama saat kebiasaannya disorot atau di-<em>ceng-cengin</em> (diejek) oleh para massa dan teman-temannya. Ia membangun机制 mekanisme pertahanan psikologis ekstrem dengan menyangkal perasaannya sendiri.
+                            Meskipun bukti kebucinannya bertebaran, Dika memiliki ego yang sangat rapuh, terutama saat kebiasaannya disorot atau di-<em>ceng-cengin</em> (diejek) oleh para massa dan teman-temannya[cite: 2]. Ia membangun mekanisme pertahanan psikologis ekstrem dengan menyangkal perasaannya sendiri[cite: 2].
                         </p>
                         <p>
-                            Dalam upayanya melarikan diri dari roasting massal, Dika pernah mendeklarasikan diri secara publik bahwa ia sama sekali tidak menyukai Chisa. Ia bahkan mengklaim posisi sebagai <strong>"Hater Nomor 2 Chisa setelah Kojes"</strong>. Dika membangun narasi bahwa Chisa adalah karakter yang buruk, dengan alasan yang sangat dicari-cari, seperti <em>"terlalu banyak diam dalam dialog cerita"</em>. Namun, klaim ini dengan mudah dipatahkan oleh agen intelijen sirkel.
+                            Dalam upayanya melarikan diri dari roasting massal, Dika pernah mendeklarasikan diri secara publik bahwa ia sama sekali tidak menyukai Chisa[cite: 2]. Ia bahkan mengklaim posisi sebagai <strong>"Hater Nomor 2 Chisa setelah Kojes"</strong>[cite: 2]. Dika membangun narasi bahwa Chisa adalah karakter yang buruk, dengan alasan yang sangat dicari-cari, seperti <em>"terlalu banyak diam dalam dialog cerita"</em>[cite: 2]. Namun, klaim ini dengan mudah dipatahkan oleh agen intelijen sirkel[cite: 2].
                         </p>
                     </section>
 
@@ -322,7 +330,7 @@
                             2. Skandal "Karbit Biru" dan Hipokrisi Skin Chisa
                         </h2>
                         <p class="mb-3">
-                            Krisis identitas Dika semakin memburuk saat ia mencoba memancing kecemburuan (fiktif) dengan melakukan "perselingkuhan visual". Dika sering berpindah haluan secara instan (karbitan) setiap kali ada karakter baru yang memiliki palet warna dominan biru. Ia tercatat pernah memuja Furina (dari Genshin Impact) dan Shorekeeper (dari Wuthering Waves), mencoba meyakinkan publik bahwa ia sudah berpindah hati.
+                            Krisis identitas Dika semakin memburuk saat ia mencoba memancing kecemburuan (fiktif) dengan melakukan "perselingkuhan visual"[cite: 3]. Dika sering berpindah haluan secara instan (karbitan) setiap kali ada karakter baru yang memiliki palet warna dominan biru[cite: 3]. Ia tercatat pernah memuja Furina (dari Genshin Impact) dan Shorekeeper (dari Wuthering Waves), mencoba meyakinkan publik bahwa ia sudah berpindah hati[cite: 3].
                         </p>
                         
                         <!-- Callout Quote Dika -->
@@ -333,7 +341,7 @@
                         </div>
 
                         <p>
-                            Ironisnya, argumen ini justru menjadi senjata makan tuan. Pernyataan Dika menjadi perdebatan sengit dan bahan ejekan abadi (meme) di komunitasnya. Pasalnya, meskipun Dika bersikeras menuntut Chisa untuk memiliki skin (kostum) agar tidak menjadi "hama", kenyataan di lapangan menunjukkan bahwa Dika sendiri tidak memiliki kemampuan atau usaha keras finansial untuk membeli skin tersebut. Statusnya yang tidak bisa mengusahakan skin ini mengekspos hipokrisinya sebagai pria <em>tsundere</em> yang banyak menuntut namun minim modal, membuatnya semakin di-bully habis-habisan oleh kawan-kawannya.
+                            Ironisnya, argumen ini justru menjadi senjata makan tuan[cite: 3]. Pernyataan Dika menjadi perdebatan sengit dan bahan ejekan abadi (meme) di komunitasnya[cite: 3]. Pasalnya, meskipun Dika bersikeras menuntut Chisa untuk memiliki skin (kostum) agar tidak menjadi "hama", kenyataan di lapangan menunjukkan bahwa Dika sendiri tidak memiliki kemampuan atau usaha keras finansial untuk membeli skin tersebut[cite: 3]. Statusnya yang tidak bisa mengusahakan skin ini mengekspos hipokrisinya sebagai pria <em>tsundere</em> yang banyak menuntut namun minim modal, membuatnya semakin di-bully habis-habisan oleh kawan-kawannya[cite: 3].
                         </p>
                     </section>
 
@@ -343,10 +351,10 @@
                             3. Operasi Propaganda WIBD & Kesaksian Mysterenoch
                         </h2>
                         <p class="mb-3">
-                            Tidak tahan dengan kebohongan publik yang terus dinarasikan oleh Dika, anggota komite WIBD (Waktu Indonesia Bully Dika) melancarkan operasi propaganda berskala besar. Karena Dika memiliki relasi dan menjabat sebagai moderator di beberapa saluran, WIBD menggunakan kekuatan kapital (donasi berbayar/Saweria) untuk menyusup ke siaran langsung (live stream) para streamer profesional.
+                            Tidak tahan dengan kebohongan publik yang terus dinarasikan oleh Dika, anggota komite WIBD (Waktu Indonesia Bully Dika) melancarkan operasi propaganda berskala besar[cite: 3]. Karena Dika memiliki relasi dan menjabat sebagai moderator di beberapa saluran, WIBD menggunakan kekuatan kapital (donasi berbayar/Saweria) untuk menyusup ke siaran langsung (live stream) para streamer profesional[cite: 3].
                         </p>
                         <p class="mb-3">
-                            Misi WIBD adalah satu: memaksa para streamer untuk membacakan pesan donasi yang membongkar kedok keharmonisan Dika dan waifunya. Operasi ini mencapai puncaknya pada <strong>19 Juli 2026</strong>.<a href="#ref-2" class="wiki-ref">[2]</a>
+                            Misi WIBD adalah satu: memaksa para streamer untuk membacakan pesan donasi yang membongkar kedok keharmonisan Dika dan waifunya[cite: 3]. Operasi ini mencapai puncaknya pada <strong>19 Juli 2026</strong>.<a href="#ref-2" class="wiki-ref">[2]</a>
                         </p>
 
                         <!-- Quote Mysterenoch Banner -->
@@ -362,7 +370,7 @@
                         </div>
 
                         <p>
-                            Pernyataan dari Mysterenoch ini memicu efek domino. Tim WIBD kini bertekad untuk menyebarkan "kabar gembira" ini secara masif, menyumbang donasi ke lebih banyak streamer hanya untuk memastikan Dika tidak memiliki tempat bersembunyi di platform streaming mana pun.
+                            Pernyataan dari Mysterenoch ini memicu efek domino[cite: 4]. Tim WIBD kini bertekad untuk menyebarkan "kabar gembira" ini secara masif, menyumbang donasi ke lebih banyak streamer hanya untuk memastikan Dika tidak memiliki tempat bersembunyi di platform streaming mana pun[cite: 4].
                         </p>
                     </section>
 
@@ -379,7 +387,7 @@
                                     Akun alt/cadangan yang dibuat untuk menutupi identitas asli Dika saat berinteraksi di Discord.
                                 </span>
                             </span>
-                            ) di server Discord. Namun, kecerdasannya tidak sebanding dengan ke-bucin-annya. Dika sering lupa berganti akun atau salah menggunakan profil saat merespons konten tentang Chisa, menghasilkan rentetan 
+                            ) di server Discord[cite: 5]. Namun, kecerdasannya tidak sebanding dengan ke-bucin-annya[cite: 5]. Dika sering lupa berganti akun atau salah menggunakan profil saat merespons konten tentang Chisa, menghasilkan rentetan 
                             <span class="tooltip-container">
                                 Dokumen Asli (Doksli)
                                 <span class="tooltip-box bg-gray-900 text-white text-xs p-2.5 rounded shadow-xl font-normal">
@@ -394,41 +402,41 @@
                             <div id="sub-5-1" class="bg-gray-50 dark:bg-wikiDarkCard p-3.5 rounded border border-gray-200 dark:border-gray-800">
                                 <h3 class="font-bold text-base text-blue-600 dark:text-blue-400 mb-1">4.1 Deklarasi Utama: "Pemuja Chisa Nomor 1"</h3>
                                 <p class="text-sm">
-                                    Melalui akun utamanya (<code>dikaayuuki</code>), sebuah tangkapan layar profil berhasil diamankan. Profil tersebut menggunakan display name <strong>"Pemuja Chisa Nomor 1"</strong>, dengan pesan status <em>"Love Chisa Selamanya!"</em>. Ia juga menyematkan dua role eksklusif ke akunnya sendiri, yaitu <code>| Certified Suami Chisa</code> dan <code>Penjaga Posko</code>.
+                                    Melalui akun utamanya (<code>dikaayuuki</code>), sebuah tangkapan layar profil berhasil diamankan[cite: 5]. Profil tersebut menggunakan display name <strong>"Pemuja Chisa Nomor 1"</strong>, dengan pesan status <em>"Love Chisa Selamanya!"</em>[cite: 5]. Ia juga menyematkan dua role eksklusif ke akunnya sendiri, yaitu <code>| Certified Suami Chisa</code> dan <code>Penjaga Posko</code>[cite: 5].
                                 </p>
                             </div>
 
                             <div id="sub-5-2" class="bg-gray-50 dark:bg-wikiDarkCard p-3.5 rounded border border-gray-200 dark:border-gray-800">
                                 <h3 class="font-bold text-base text-blue-600 dark:text-blue-400 mb-1">4.2 Blunder Akun Radiance: Membocorkan Wishlist Sendiri</h3>
                                 <p class="text-sm">
-                                    Pada 26 April 2024, sebuah draf rahasia berjudul "Wishlist Dika" bocor ke publik. Dokumen itu berisi empat pilar hidup: <em>"Chattan bareng chisa, Mitem bareng chisa, Vc bareng chisa, Happy bareng chisa."</em>
+                                    Pada 26 April 2024, sebuah draf rahasia berjudul "Wishlist Dika" bocor ke publik[cite: 5]. Dokumen itu berisi empat pilar hidup: <em>"Chattan bareng chisa, Mitem bareng chisa, Vc bareng chisa, Happy bareng chisa."</em>[cite: 5]
                                 </p>
                                 <p class="text-sm mt-1">
-                                    Hal yang paling epik dari doksli ini adalah: Pengunggah dokumen tersebut menggunakan akun bernama <strong>Radiance: Stellar-Conduct</strong>. Investigasi WIBD menemukan fakta membagongkan bahwa Radiance adalah Dika itu sendiri! Dalam upayanya mencari simpati atau sekadar caper (cari perhatian), Dika membocorkan manifesto halunya sendiri menggunakan akun alt.
+                                    Hal yang paling epik dari doksli ini adalah: Pengunggah dokumen tersebut menggunakan akun bernama <strong>Radiance: Stellar-Conduct</strong>[cite: 5]. Investigasi WIBD menemukan fakta membagongkan bahwa Radiance adalah Dika itu sendiri![cite: 5] Dalam upayanya mencari simpati atau sekadar caper (cari perhatian), Dika membocorkan manifesto halunya sendiri menggunakan akun alt[cite: 5].
                                 </p>
                             </div>
 
                             <div id="sub-5-3" class="bg-gray-50 dark:bg-wikiDarkCard p-3.5 rounded border border-gray-200 dark:border-gray-800">
                                 <h3 class="font-bold text-base text-blue-600 dark:text-blue-400 mb-1">4.3 Insiden Pelampung: Insting Ayah dari Radiance</h3>
                                 <p class="text-sm">
-                                    Masih menggunakan akun Radiance: Stellar-Conduct, ke-bucin-an Dika kembali ter-ekspos pada Juni 2025. Ketika anggota server bernama <em>Chino es dawet</em> membagikan fanart chibi Chisa yang sedang tidur di atas ban pelampung renang, akun Radiance merespons dengan panik: <em>"Waduh chisa jgn gitu nanti masuk angin"</em>. Hal ini menobatkan Dika sebagai pria yang mengkhawatirkan sistem imun dari sekumpulan piksel dua dimensi.
+                                    Masih menggunakan akun Radiance: Stellar-Conduct, ke-bucin-an Dika kembali ter-ekspos pada Juni 2025[cite: 5]. Ketika anggota server bernama <em>Chino es dawet</em> membagikan fanart chibi Chisa yang sedang tidur di atas ban pelampung renang, akun Radiance merespons dengan panik: <em>"Waduh chisa jgn gitu nanti masuk angin"</em>[cite: 5]. Hal ini menobatkan Dika sebagai pria yang mengkhawatirkan sistem imun dari sekumpulan piksel dua dimensi[cite: 5].
                                 </p>
                             </div>
 
                             <div id="sub-5-4" class="bg-gray-50 dark:bg-wikiDarkCard p-3.5 rounded border border-gray-200 dark:border-gray-800">
                                 <h3 class="font-bold text-base text-blue-600 dark:text-blue-400 mb-1">4.4 Ritual Pagi via "Opung Dika dot.m"</h3>
                                 <p class="text-sm">
-                                    Kegagalan Dika menyembunyikan identitas kembali terjadi saat ia menggunakan akun alt bernama <strong>Opung Dika dot.m</strong>. Melalui akun ini, Dika tertangkap basah mengirimkan mantra ritual paginya di obrolan umum yang berbunyi: <em>"selamat pagi, semangat pagi menguncangi chisa"</em>.
+                                    Kegagalan Dika menyembunyikan identitas kembali terjadi saat ia menggunakan akun alt bernama <strong>Opung Dika dot.m</strong>[cite: 6]. Melalui akun ini, Dika tertangkap basah mengirimkan mantra ritual paginya di obrolan umum yang berbunyi: <em>"selamat pagi, semangat pagi menguncangi chisa"</em>[cite: 6].
                                 </p>
                             </div>
 
                             <div id="sub-5-5" class="bg-gray-50 dark:bg-wikiDarkCard p-3.5 rounded border border-gray-200 dark:border-gray-800">
                                 <h3 class="font-bold text-base text-blue-600 dark:text-blue-400 mb-1">4.5 Akun "Pemuja Odette" yang Di-Skakmat Fioo</h3>
                                 <p class="text-sm">
-                                    Klimaks dari pembongkaran kepribadian ganda Dika terjadi pada 22 Mei 2026. Saat itu, Dika sedang menggunakan akun samaran yang seolah menunjukkan ia adalah karbitan game lain, dengan nama <strong>Pemuja Odette dan Simper Furina</strong>. Mengetahui siapa sebenarnya di balik akun itu, Panitera WIBD, Fioo, melontarkan godaan mematikan: <em>"bg chisa pasti fans no 1 nya dia ya"</em>.
+                                    Klimaks dari pembongkaran kepribadian ganda Dika terjadi pada 22 Mei 2026[cite: 6]. Saat itu, Dika sedang menggunakan akun samaran yang seolah menunjukkan ia adalah karbitan game lain, dengan nama <strong>Pemuja Odette dan Simper Furina</strong>[cite: 6]. Mengetahui siapa sebenarnya di balik akun itu, Panitera WIBD, Fioo, melontarkan godaan mematikan: <em>"bg chisa pasti fans no 1 nya dia ya"</em>[cite: 6].
                                 </p>
                                 <p class="text-sm mt-1">
-                                    Alih-alih marah layaknya seorang hater sejati, akun Pemuja Odette tersebut malah salah tingkah dan merespons dengan penuh nuansa tsundere: <em>"ih kamu bisa aja"</em>. Skakmat total.
+                                    Alih-alih marah layaknya seorang hater sejati, akun Pemuja Odette tersebut malah salah tingkah dan merespons dengan penuh nuansa tsundere: <em>"ih kamu bisa aja"</em>[cite: 6]. Skakmat total[cite: 6].
                                 </p>
                             </div>
                         </div>
@@ -440,10 +448,10 @@
                             5. Rezim LDR Hardware (Masa Perwalian Joki)
                         </h2>
                         <p class="mb-3">
-                            Kondisi klinis Dika semakin kritis saat memasuki era <strong>Tragedi LDR Hardware</strong>. Perangkatnya usang dan ia harus menabung merakit PC baru. Tanpa sarana untuk berinteraksi langsung dengan Chisa, akun game Dika dititipkan kepada Joki.
+                            Kondisi klinis Dika semakin kritis saat memasuki era <strong>Tragedi LDR Hardware</strong>[cite: 7]. Perangkatnya usang dan ia harus menabung merakit PC baru[cite: 7]. Tanpa sarana untuk berinteraksi langsung dengan Chisa, akun game Dika dititipkan kepada Joki[cite: 7].
                         </p>
                         <p>
-                            Di sinilah sindrom <em>withdrawal</em> (sakaw waifu) terlihat sangat jelas. Meskipun di depan publik ia mengaku sebagai Hater Nomor 2, di belakang layar ia terus meneror Jokinya setiap malam, menanyakan perkembangan akun, kecukupan Artifact, dan keselamatan Chisa.
+                            Di sinilah sindrom <em>withdrawal</em> (sakaw waifu) terlihat sangat jelas[cite: 7]. Meskipun di depan publik ia mengaku sebagai Hater Nomor 2, di belakang layar ia terus meneror Jokinya setiap malam, menanyakan perkembangan akun, kecukupan Artifact, dan keselamatan Chisa[cite: 7].
                         </p>
                     </section>
 
@@ -453,7 +461,7 @@
                             6. Otoritas Tertinggi WIBD (Waktu Indonesia Bully Dika)
                         </h2>
                         <p class="mb-4">
-                            Untuk mengawal kedamaian dan membongkar kepalsuan Dika, sekumpulan veteran server membentuk pakta militer-komedi bernama <strong>WIBD (Waktu Indonesia Bully Dika)</strong>. WIBD merupakan lembaga peradilan eksekutorial yang memonitor agar Dika tidak berbohong soal perasaan dan kemiskinannya.
+                            Untuk mengawal kedamaian dan membongkar kepalsuan Dika, sekumpulan veteran server membentuk pakta militer-komedi bernama <strong>WIBD (Waktu Indonesia Bully Dika)</strong>[cite: 7]. WIBD merupakan lembaga peradilan eksekutorial yang memonitor agar Dika tidak berbohong soal perasaan dan kemiskinannya[cite: 7].
                         </p>
 
                         <!-- Interactive WIBD Cards -->
@@ -546,7 +554,7 @@
                         </div>
 
                         <p class="mt-4 italic text-sm text-gray-600 dark:text-gray-400">
-                            Hingga detik ini, perang dingin antara kebohongan tsundere Lord Dika Al-Gachawi, pasukan akun samarannya, dan kampanye propaganda kebenaran WIBD masih terus berlangsung di seluruh penjuru Discord.
+                            Hingga detik ini, perang dingin antara kebohongan tsundere Lord Dika Al-Gachawi, pasukan akun samarannya, dan kampanye propaganda kebenaran WIBD masih terus berlangsung di seluruh penjuru Discord[cite: 8].
                         </p>
                     </section>
 
@@ -556,9 +564,9 @@
                             7. Referensi Fiktif
                         </h2>
                         <ol class="list-decimal list-inside text-xs space-y-1.5 text-gray-600 dark:text-gray-400">
-                            <li id="ref-1">Arsip Nasional Discord WIBD, <em>"Skandal Kebocoran Sendiri Wishlist Dika"</em>, File: 26/04/24.</li>
-                            <li id="ref-2">Transkrip Livestream Mysterenoch (19 Juli 2026). <em>"Deklarasi El Potential"</em>.</li>
-                            <li id="ref-3">Biro Investigasi Akun Samaran WIBD (2026). <em>"Mengungkap Radiance, Opung, dan Odette sebagai Dika"</em>.</li>
+                            <li id="ref-1">Arsip Nasional Discord WIBD, <em>"Skandal Kebocoran Sendiri Wishlist Dika"</em>, File: 26/04/24[cite: 8].</li>
+                            <li id="ref-2">Transkrip Livestream Mysterenoch (19 Juli 2026). <em>"Deklarasi El Potential"</em>[cite: 8].</li>
+                            <li id="ref-3">Biro Investigasi Akun Samaran WIBD (2026). <em>"Mengungkap Radiance, Opung, dan Odette sebagai Dika"</em>[cite: 8].</li>
                         </ol>
                     </section>
 
@@ -581,13 +589,12 @@
         </div>
     </footer>
 
-    <!-- Interactive Script -->
+    <!-- Interactive Scripts -->
     <script>
         // Dark Theme Toggle Logic
         const themeToggleBtn = document.getElementById('themeToggleBtn');
         const htmlElement = document.documentElement;
 
-        // Load theme preferences
         if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
             htmlElement.classList.add('dark');
         } else {
@@ -617,7 +624,6 @@
             sidebar.classList.add('-translate-x-full');
         });
 
-        // Close mobile sidebar on link click
         document.querySelectorAll('.toc-link').forEach(link => {
             link.addEventListener('click', () => {
                 if (window.innerWidth < 768) {
@@ -626,24 +632,65 @@
             });
         });
 
-        // Search Filter (Simple In-Page Highlight/Search)
+        // Interactive Real-Time Search Bar with Dropdown
         const searchInput = document.getElementById('searchInput');
-        searchInput.addEventListener('keyup', (e) => {
-            const query = e.target.value.toLowerCase();
-            const textNodes = document.querySelectorAll('main p, main h2, main h3');
+        const searchResults = document.getElementById('searchSearchResults');
+
+        const searchIndex = [
+            { title: "1. Ringkasan & Profil", target: "#ringkasan", keyword: "dika lord chisa gachawi profil" },
+            { title: "2. Kontroversi Tsundere & Hater No. 2", target: "#tsundere", keyword: "tsundere hater kojes penyangkalan" },
+            { title: "3. Skandal Karbit Biru & Skin Chisa", target: "#karbit-biru", keyword: "karbit biru skin furina shorekeeper hama" },
+            { title: "4. Operasi Propaganda WIBD & Mysterenoch", target: "#propaganda", keyword: "propaganda saweria mysterenoch 19 juli streamer" },
+            { title: "5. Tragedi Kepribadian Ganda (Burner Accounts)", target: "#kepribadian-ganda", keyword: "burner account doksli alt dikaayuuki" },
+            { title: "5.1 Pemuja Chisa Nomor 1", target: "#sub-5-1", keyword: "pemuja chisa nomor 1 posko" },
+            { title: "5.2 Blunder Akun Radiance (Wishlist Dika)", target: "#sub-5-2", keyword: "radiance wishlist chattan mitem vc happy" },
+            { title: "5.3 Insiden Pelampung Renang Chisa", target: "#sub-5-3", keyword: "pelampung masuk angin chino es dawet" },
+            { title: "5.4 Ritual Pagi Opung Dika", target: "#sub-5-4", keyword: "opung dika menguncangi ritual pagi" },
+            { title: "5.5 Akun Pemuja Odette Skakmat Fioo", target: "#sub-5-5", keyword: "odette fioo skakmat tsundere kamu bisa aja" },
+            { title: "6. Rezim LDR Hardware (Perwalian Joki)", target: "#ldr-hardware", keyword: "ldr hardware joki pc artifact" },
+            { title: "7. Otoritas Tertinggi Majelis WIBD", target: "#otoritas-wibd", keyword: "wibd majelis zip jeno shihu david thoriq fioo" }
+        ];
+
+        searchInput.addEventListener('input', (e) => {
+            const query = e.target.value.toLowerCase().trim();
             
-            if (query.length > 2) {
-                textNodes.forEach(node => {
-                    if (node.textContent.toLowerCase().includes(query)) {
-                        node.classList.add('bg-yellow-100', 'dark:bg-yellow-900/40');
-                    } else {
-                        node.classList.remove('bg-yellow-100', 'dark:bg-yellow-900/40');
-                    }
-                });
+            if (query.length < 2) {
+                searchResults.classList.add('hidden');
+                searchResults.innerHTML = '';
+                return;
+            }
+
+            const matches = searchIndex.filter(item => 
+                item.title.toLowerCase().includes(query) || item.keyword.includes(query)
+            );
+
+            if (matches.length > 0) {
+                searchResults.innerHTML = matches.map(item => `
+                    <a href="${item.target}" class="search-item block px-4 py-2 hover:bg-blue-50 dark:hover:bg-gray-800 text-gray-800 dark:text-gray-200 border-b border-gray-100 dark:border-gray-800 last:border-none">
+                        <i class="fa-solid fa-hashtag text-blue-500 mr-2 text-xs"></i>${item.title}
+                    </a>
+                `).join('');
+                searchResults.classList.remove('hidden');
             } else {
-                textNodes.forEach(node => {
-                    node.classList.remove('bg-yellow-100', 'dark:bg-yellow-900/40');
-                });
+                searchResults.innerHTML = `
+                    <div class="px-4 py-3 text-xs text-gray-500 dark:text-gray-400 italic text-center">
+                        Tidak ada bab yang cocok dengan "${query}"
+                    </div>
+                `;
+                searchResults.classList.remove('hidden');
+            }
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!searchInput.contains(e.target) && !searchResults.contains(e.target)) {
+                searchResults.classList.add('hidden');
+            }
+        });
+
+        searchResults.addEventListener('click', (e) => {
+            if (e.target.closest('.search-item')) {
+                searchResults.classList.add('hidden');
+                searchInput.value = '';
             }
         });
     </script>
